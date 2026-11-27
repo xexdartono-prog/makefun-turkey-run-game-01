@@ -1,0 +1,20 @@
+// Gobble Dash tuning: canvas size, physics, spawn pacing and scoring.
+const CONFIG = {
+  width: 1024,
+  height: 640,
+  groundY: 520,
+  gravity: 2100,
+  jumpVelocity: -820,
+  baseSpeed: 320,
+  maxSpeed: 640,
+  speedRamp: 4.2,
+  escapeDistance: 500,
+  startLives: 3,
+  cornScore: 25,
+  meterScore: 1,
+  farmerStartGap: 210,
+  farmerHitGain: 46,
+  farmerRecoverPerSec: 7,
+  spawnMinGap: 0.85,
+  spawnMaxGap: 1.5,
+};
